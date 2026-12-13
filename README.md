@@ -1,16 +1,31 @@
-# React + Vite
+# Movie Collection
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+En React-övning där du ska skapa en interaktiv filmsamling. När användaren klickar på en filmknapp ska information om den valda filmen visas.
 
-Currently, two official plugins are available:
+## Syfte
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Att träna på hur följande fungerar tillsammans i React:
 
-## React Compiler
+- `useState` – hantera vald film.
+- `useEffect` – reagera på förändringar i state.
+- `.map()` – rendera filmknappar.
+- `.find()` – hitta rätt filmobjekt.
+- Props – skicka data till en komponent.
+- Villkorlig rendering – visa innehåll baserat på state.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Kom igång
 
-## Expanding the ESLint configuration
+1. Klona projektet.
+2. Öppna projektet i VS Code.
+3. Installera dependencies med `npm install`.
+4. Starta projektet med `npm run dev`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Uppgift
+
+Styling, filmdata och komponenten `MovieCard` finns redan i projektet.
+
+Öppna `App.jsx` och följ de numrerade TODO-kommentarerna i ordning för att implementera funktionaliteten.
+
+Testa att samtliga filmknappar fungerar och att rätt filminformation visas.
+
+Lycka till!
