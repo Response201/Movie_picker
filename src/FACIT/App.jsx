@@ -21,7 +21,7 @@ function App() {
       <h1>Movie Collection</h1>
       <p>Välj en film för att visa mer information.</p>
 
-      <div className="movie-buttons">
+      <section className="movie-buttons">
 
         {/* STEG 2: Skapa en knapp för varje film. */}
         {/* STEG 3: Spara filmens id när knappen klickas. */}
@@ -35,7 +35,7 @@ function App() {
           </button>
         ))}
 
-      </div>
+      </section>
 
       <section className="movie-container">
 
