@@ -24,7 +24,7 @@ function App() {
       <h1>Movie Collection</h1>
       <p>Välj en film för att visa mer information.</p>
 
-      <div className="movie-buttons">
+      <section className="movie-buttons">
 
         {/* TODO 2: Använd .map() för att skapa en knapp för varje film i movies.
             Använd filmens titel som knapptext
@@ -35,7 +35,7 @@ function App() {
             Vid klick ska filmens id sparas i selectedId
             med hjälp av setSelectedId(). */}
 
-      </div>
+      </section>
 
       <section className="movie-container">
 
